@@ -103,7 +103,7 @@ Dark mode is handled with `localStorage` and a class toggle on the body.
 
 - **Instagram:** https://instagram.com/taha.mz_dev
 - **GitHub:** https://github.com/MozafariDev
-- **Website:** https://mozafari.vercel.app
+- **Website:** https://mozafari.cv
 ---
 
 ## 📌 Project Status
